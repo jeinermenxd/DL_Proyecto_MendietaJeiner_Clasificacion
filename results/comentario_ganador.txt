@@ -1,0 +1,1 @@
+Modelo ganador: C_EfficientNetB0. Se seleccionó por mayor F1 macro en test (F1=0.998), con Accuracy=0.998 y ROC-AUC=1.000. Este modelo muestra mejor equilibrio entre rendimiento global y balance por clase.
